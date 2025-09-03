@@ -10,7 +10,7 @@ A passionate Programmer & Tech Learner from India 🇮🇳
 - 🌱 Learning **Full Stack Development (MERN)**
 - 💬 Ask me about **Python, HTML, CSS, GitHub, OpenAI**
 - 🌄 I love problem-solving, teamwork, and building impactful solutions.
-- 📫 Reach me at: **devendradhurvey58@gmail.com**
+- 📫 Reach me at: **devendradhur85@gmail.com**
 
 ---
 
